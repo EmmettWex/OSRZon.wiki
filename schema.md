@@ -1,4 +1,4 @@
-Rough draft of schema
+Rough draft of schema, I will be coming back to this during lunch to make it look professional.
 
 Tables I will need: Users table, Items table, reviews table, maybe a cart table if I want cart data to persist from session to session.
 
