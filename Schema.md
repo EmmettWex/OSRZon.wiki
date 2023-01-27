@@ -10,11 +10,11 @@ Users table:
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
-index on username, unique: true
-index on email, unique: true
-index on session_token, unique: true
-has_many: reviewed_items
-has_one: cart
+* index on username, unique: true
+* index on email, unique: true
+* index on session_token, unique: true
+* has_many: reviewed_items
+* has_one: cart
 
 Items table:
 
@@ -28,10 +28,10 @@ Items table:
 | created_at  | datetime  | not null                  |
 | updated_at  | date      | not null                  |
 
-index on: name, unique: true
-index on: cart_id
-belongs_to: cart
-has_many: reviews
+* index on: name, unique: true
+* index on: cart_id
+* belongs_to: cart
+* has_many: reviews
 
 Reviews Table:
 
@@ -45,10 +45,10 @@ Reviews Table:
 | created_at  | datetime  | not null                  |
 | updated_at  | date      | not null                  |
 
-index on: user_id
-index on: item_id
-belongs_to: author
-belongs_to: item
+* index on: user_id
+* index on: item_id
+* belongs_to: author
+* belongs_to: item
 
 
 Cart Table: ID, foreign keys for items and users has many: items belongs to: user
@@ -61,9 +61,9 @@ Cart Table: ID, foreign keys for items and users has many: items belongs to: use
 | created_at  | datetime  | not null                  |
 | updated_at  | date      | not null                  |
 
-index on: item_id
-index on: user_id
-has_many: items
-belongs_to: user
+* index on: item_id
+* index on: user_id
+* has_many: items
+* belongs_to: user
 
 ** may look into making an address table as well **
