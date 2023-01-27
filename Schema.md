@@ -1,4 +1,4 @@
-# `Users table`
+## `Users`
 
 | Column Name     | Data Type | Details                   |
 |-----------------|-----------|---------------------------|
@@ -16,7 +16,7 @@
 * has_many: reviewed_items
 * has_one: cart
 
-Items table:
+## `Items`
 
 | Column Name | Data Type | Details                   |
 |-------------|-----------|---------------------------|
@@ -33,7 +33,7 @@ Items table:
 * belongs_to: cart
 * has_many: reviews
 
-Reviews Table:
+## `Reviews`
 
 | Column Name | Data Type | Details                   |
 |-------------|-----------|---------------------------|
@@ -51,7 +51,7 @@ Reviews Table:
 * belongs_to: item
 
 
-Cart Table:
+## `Cart`
 
 | Column Name | Data Type | Details                   |
 |-------------|-----------|---------------------------|
