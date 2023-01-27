@@ -51,7 +51,7 @@ Reviews Table:
 * belongs_to: item
 
 
-Cart Table: ID, foreign keys for items and users has many: items belongs to: user
+Cart Table:
 
 | Column Name | Data Type | Details                   |
 |-------------|-----------|---------------------------|
