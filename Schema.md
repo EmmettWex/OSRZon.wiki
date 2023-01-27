@@ -1,4 +1,4 @@
-Users table:
+`Users table`
 
 | Column Name     | Data Type | Details                   |
 |-----------------|-----------|---------------------------|
