@@ -62,5 +62,3 @@
 * index on: `user_id`
 * `has_many: items`
 * `belongs_to: user`
-
-## `address` (this is a bonus feature for now)
