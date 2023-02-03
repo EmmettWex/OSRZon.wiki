@@ -10,11 +10,11 @@
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
-* index on name, unique: true
-* index on email, unique: true
-* index on session_token, unique: true
-* has_many: reviewed_items
-* has_one: cart
+* index on `name, unique: true`
+* index on `email, unique: true`
+* index on `session_token, unique: true`
+* `has_many: reviewed_items`
+* `has_one: cart`
 
 ## `items`
 
@@ -28,10 +28,10 @@
 | created_at  | datetime  | not null                  |
 | updated_at  | date      | not null                  |
 
-* index on: name, unique: true
-* index on: cart_id
-* belongs_to: cart
-* has_many: reviews
+* index on: `name, unique: true`
+* index on: `cart_id`
+* `belongs_to: cart`
+* `has_many: reviews`
 
 ## `reviews`
 
@@ -45,10 +45,10 @@
 | created_at  | datetime  | not null                  |
 | updated_at  | date      | not null                  |
 
-* index on: user_id
-* index on: item_id
-* belongs_to: author
-* belongs_to: item
+* index on: `user_id`
+* index on: `item_id`
+* `belongs_to: author`
+* `belongs_to: item`
 
 ## `cart`
 
@@ -59,8 +59,8 @@
 | created_at  | datetime  | not null                  |
 | updated_at  | date      | not null                  |
 
-* index on: user_id
-* has_many: items
-* belongs_to: user
+* index on: `user_id`
+* `has_many: items`
+* `belongs_to: user`
 
 ## `address` (this is a bonus feature for now)
