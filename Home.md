@@ -1,6 +1,6 @@
 Welcome to the Amazon_Clone wiki!
 
-# Proposal
+# Amazon OSRS Design Docs
 
 [unnamed]() (no link for something without a name)
 
