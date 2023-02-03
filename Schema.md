@@ -23,7 +23,7 @@
 | id          | bigint    | not null, primary key     |
 | name        | string    | not null, indexed, unique |
 | price       | bigint    | not null                  |
-| description | string    |                           |
+| description | string    | not null                  |
 | cart_id     | bigint    | indexed                   |
 | created_at  | datetime  | not null                  |
 | updated_at  | date      | not null                  |
