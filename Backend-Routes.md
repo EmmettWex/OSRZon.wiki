@@ -12,7 +12,7 @@
 * `DELETE /api/session` - log out
 
 ## `items`
-* `GET /api/items/` - render items, also can render by search
+* `GET /api/items` - render items, also can render by search
 * `GET /api/items/:id` - item show page
 
 ## `reviews`
