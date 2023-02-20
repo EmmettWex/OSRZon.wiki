@@ -2,7 +2,7 @@ Welcome to the Amazon_Clone wiki!
 
 # Amazon OSRS Design Docs
 
-[unnamed]() (no link for something without a name)
+[Live Link](https://amazon-osrs.onrender.com)
 
 + [MVP list](mvp-list)
 + [Schema](schema)
